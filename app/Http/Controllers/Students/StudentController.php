@@ -11,13 +11,15 @@ class StudentController extends Controller
 {
     public function index()
     {
-        return view('students.students');
+        $students = Student::with('guardian')->latest()->get();
+
+        return view('students.students', compact('students'));
     }
 
     public function create()
     {
         $guardians = Guardian::all();
-        
+
         return view('students.create', compact('guardians'));
     }
 
