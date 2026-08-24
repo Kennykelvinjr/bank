@@ -1,9 +1,10 @@
 <?php
 
-namespace App\Http\Controllers;
+namespace App\Http\Controllers\Students;
 
-use App\Models\Guardian;
-use App\Models\Student;
+use App\Http\Controllers\Controller;
+use App\Models\Guardian\Guardian;
+use App\Models\Student\Student;
 use Illuminate\Http\Request;
 
 class StudentController extends Controller

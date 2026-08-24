@@ -1,8 +1,8 @@
 <?php
 
-namespace App\Models;
+namespace App\Models\Guardian;
 
-use App\Models\Student;
+use App\Models\Student\Student;
 use Illuminate\Database\Eloquent\Model;
 
 class Guardian extends Model

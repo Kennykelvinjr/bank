@@ -1,6 +1,6 @@
 <?php
 
-use App\Http\Controllers\StudentController;
+use App\Http\Controllers\Students\StudentController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
